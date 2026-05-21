@@ -14,6 +14,7 @@ export default function Stepper({ steps }) {
   return (
     <div className="stepper">
       <div>
+        
         {steps.map(({ label, content }, index) => {
           return (
             <div key={label} className="stepper-container">
